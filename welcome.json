@@ -1,0 +1,72 @@
+{
+  "name": "Blossom – Welcome",
+  "nodes": [
+    {
+      "parameters": {
+        "formTitle": "Welcome to Blossom Language Academy ",
+        "formDescription": "<p>GROW WITH EVERY WORD</p>\n<p>Your journey to a new language starts here.</p>\n<p>Discover your level, receive a personalized study plan, and request your demo class.</p>",
+        "formFields": {
+          "values": [
+            {
+              "fieldType": "hiddenField",
+              "fieldName": "welcome",
+              "fieldValue": "true"
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "Proceed →",
+          "customCss": ":root {\n  --font-family: 'Avenir Next', Arial, sans-serif;\n  --container-width: 900px;\n  --font-size-header: 48px;\n  --font-size-paragraph: 19px;\n  --color-header: #663B56;\n  --color-card-bg: rgba(255,255,255,.88);\n  --color-card-border: #E5CBDF;\n  --color-submit-btn-bg: #864466;\n  --color-submit-btn-text: #fff;\n  --border-radius-card: 32px;\n  --submit-btn-height: 60px;\n  --padding-card: 56px;\n}\nbody {\n  min-height: 100vh;\n  background: linear-gradient(135deg,#F8DCE9,#E8DDF6,#E4F2EB);\n}\n.container {\n  width: min(900px, 92vw) !important;\n}\n#n8n-form {\n  text-align: center;\n  border-radius: 32px;\n  backdrop-filter: blur(10px);\n  box-shadow: 0 22px 70px #70456626;\n}\n.form-header::before {\n  content: '✿';\n  display: block;\n  font-size: 72px;\n  color: #A46181;\n  margin-bottom: 12px;\n}\nh1 {\n  font-family: Georgia, serif;\n  font-size: clamp(30px, 4vw, 48px);\n  line-height: 1.25;\n  color: #663B56;\n}\np {\n  color: #654D63;\n  line-height: 1.7;\n}\nbutton[type='submit'] {\n  background: linear-gradient(135deg,#A46181,#754061);\n  border-radius: 16px;\n  font-size: 20px;\n  font-weight: 600;\n  max-width: 300px;\n  margin: 25px auto 0;\n}\n@media (max-width:600px) {\n  :root { --padding-card: 24px; }\n}"
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.8,
+      "position": [
+        0,
+        0
+      ],
+      "id": "e1bd09ed-cc33-4831-afea-405bf9cb05c4",
+      "name": "Welcome to Blossom Language Academy",
+      "webhookId": "057367ff-a16a-4d59-bef1-5b0446b59e26"
+    },
+    {
+      "parameters": {
+        "operation": "completion",
+        "respondWith": "redirect",
+        "redirectUrl": "https://example.com/REPLACE_WITH_ENROLLMENT_TEST_FORM_URL",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.form",
+      "typeVersion": 2.6,
+      "position": [
+        224,
+        0
+      ],
+      "id": "36521d7f-ae55-4a35-a86a-492f692c15fc",
+      "name": "Form",
+      "webhookId": "5938c46d-a768-4106-bd08-a28283052e31"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Welcome to Blossom Language Academy": {
+      "main": [
+        [
+          {
+            "node": "Form",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "nodeGroups": [],
+  "tags": []
+}
