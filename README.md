@@ -7,6 +7,13 @@ Blossom demonstrates an enrollment workflow for an online language academy. It r
 > Demonstration only. These exports are sanitized and inactive. They require configuration and are not ready for production. The three workflows include the branded form designs and a separate welcome page.
 
 ## How it works
+## Preview
+
+### Welcome page
+![Blossom welcome page](welcome.png)
+
+### Student registration
+![Blossom registration form](registration.png)
 
 ```mermaid
 flowchart TD
